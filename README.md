@@ -7,11 +7,13 @@
 | ------- | ------- |
 | [0061-rotate-list](https://github.com/drag0zz7/leetcode-solutions/tree/main/0061-rotate-list/) | Medium |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/drag0zz7/leetcode-solutions/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
+| [0086-partition-list](https://github.com/drag0zz7/leetcode-solutions/tree/main/0086-partition-list/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0061-rotate-list](https://github.com/drag0zz7/leetcode-solutions/tree/main/0061-rotate-list/) | Medium |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/drag0zz7/leetcode-solutions/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
+| [0086-partition-list](https://github.com/drag0zz7/leetcode-solutions/tree/main/0086-partition-list/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |

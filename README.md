@@ -8,6 +8,7 @@
 | [0061-rotate-list](https://github.com/drag0zz7/leetcode-solutions/tree/main/0061-rotate-list/) | Medium |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/drag0zz7/leetcode-solutions/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0086-partition-list](https://github.com/drag0zz7/leetcode-solutions/tree/main/0086-partition-list/) | Medium |
+| [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/drag0zz7/leetcode-solutions/tree/main/0117-populating-next-right-pointers-in-each-node-ii/) | Medium |
 | [0146-lru-cache](https://github.com/drag0zz7/leetcode-solutions/tree/main/0146-lru-cache/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -40,12 +41,14 @@
 | [0101-symmetric-tree](https://github.com/drag0zz7/leetcode-solutions/tree/main/0101-symmetric-tree/) | Easy |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/drag0zz7/leetcode-solutions/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/drag0zz7/leetcode-solutions/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
+| [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/drag0zz7/leetcode-solutions/tree/main/0117-populating-next-right-pointers-in-each-node-ii/) | Medium |
 | [0226-invert-binary-tree](https://github.com/drag0zz7/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/drag0zz7/leetcode-solutions/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/drag0zz7/leetcode-solutions/tree/main/0101-symmetric-tree/) | Easy |
+| [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/drag0zz7/leetcode-solutions/tree/main/0117-populating-next-right-pointers-in-each-node-ii/) | Medium |
 | [0226-invert-binary-tree](https://github.com/drag0zz7/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/drag0zz7/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Breadth-First Search
@@ -53,6 +56,7 @@
 | ------- | ------- |
 | [0100-same-tree](https://github.com/drag0zz7/leetcode-solutions/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/drag0zz7/leetcode-solutions/tree/main/0101-symmetric-tree/) | Easy |
+| [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/drag0zz7/leetcode-solutions/tree/main/0117-populating-next-right-pointers-in-each-node-ii/) | Medium |
 | [0226-invert-binary-tree](https://github.com/drag0zz7/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/drag0zz7/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Binary Tree
@@ -62,6 +66,7 @@
 | [0101-symmetric-tree](https://github.com/drag0zz7/leetcode-solutions/tree/main/0101-symmetric-tree/) | Easy |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/drag0zz7/leetcode-solutions/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/drag0zz7/leetcode-solutions/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
+| [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/drag0zz7/leetcode-solutions/tree/main/0117-populating-next-right-pointers-in-each-node-ii/) | Medium |
 | [0226-invert-binary-tree](https://github.com/drag0zz7/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
 ## Array
 | Problem Name | Difficulty |

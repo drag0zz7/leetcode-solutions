@@ -45,6 +45,7 @@
 | [0112-path-sum](https://github.com/drag0zz7/leetcode-solutions/tree/main/0112-path-sum/) | Easy |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/drag0zz7/leetcode-solutions/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/drag0zz7/leetcode-solutions/tree/main/0117-populating-next-right-pointers-in-each-node-ii/) | Medium |
+| [0129-sum-root-to-leaf-numbers](https://github.com/drag0zz7/leetcode-solutions/tree/main/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0226-invert-binary-tree](https://github.com/drag0zz7/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -54,6 +55,7 @@
 | [0112-path-sum](https://github.com/drag0zz7/leetcode-solutions/tree/main/0112-path-sum/) | Easy |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/drag0zz7/leetcode-solutions/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/drag0zz7/leetcode-solutions/tree/main/0117-populating-next-right-pointers-in-each-node-ii/) | Medium |
+| [0129-sum-root-to-leaf-numbers](https://github.com/drag0zz7/leetcode-solutions/tree/main/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0226-invert-binary-tree](https://github.com/drag0zz7/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/drag0zz7/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Breadth-First Search
@@ -75,6 +77,7 @@
 | [0112-path-sum](https://github.com/drag0zz7/leetcode-solutions/tree/main/0112-path-sum/) | Easy |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/drag0zz7/leetcode-solutions/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/drag0zz7/leetcode-solutions/tree/main/0117-populating-next-right-pointers-in-each-node-ii/) | Medium |
+| [0129-sum-root-to-leaf-numbers](https://github.com/drag0zz7/leetcode-solutions/tree/main/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0226-invert-binary-tree](https://github.com/drag0zz7/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
 ## Array
 | Problem Name | Difficulty |

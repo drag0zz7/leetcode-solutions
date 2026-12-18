@@ -46,6 +46,7 @@
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/drag0zz7/leetcode-solutions/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/drag0zz7/leetcode-solutions/tree/main/0117-populating-next-right-pointers-in-each-node-ii/) | Medium |
 | [0129-sum-root-to-leaf-numbers](https://github.com/drag0zz7/leetcode-solutions/tree/main/0129-sum-root-to-leaf-numbers/) | Medium |
+| [0222-count-complete-tree-nodes](https://github.com/drag0zz7/leetcode-solutions/tree/main/0222-count-complete-tree-nodes/) | Medium |
 | [0226-invert-binary-tree](https://github.com/drag0zz7/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -78,6 +79,7 @@
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/drag0zz7/leetcode-solutions/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/drag0zz7/leetcode-solutions/tree/main/0117-populating-next-right-pointers-in-each-node-ii/) | Medium |
 | [0129-sum-root-to-leaf-numbers](https://github.com/drag0zz7/leetcode-solutions/tree/main/0129-sum-root-to-leaf-numbers/) | Medium |
+| [0222-count-complete-tree-nodes](https://github.com/drag0zz7/leetcode-solutions/tree/main/0222-count-complete-tree-nodes/) | Medium |
 | [0226-invert-binary-tree](https://github.com/drag0zz7/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
 ## Array
 | Problem Name | Difficulty |
@@ -108,4 +110,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/drag0zz7/leetcode-solutions/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0222-count-complete-tree-nodes](https://github.com/drag0zz7/leetcode-solutions/tree/main/0222-count-complete-tree-nodes/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0222-count-complete-tree-nodes](https://github.com/drag0zz7/leetcode-solutions/tree/main/0222-count-complete-tree-nodes/) | Medium |
 <!---LeetCode Topics End-->

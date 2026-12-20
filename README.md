@@ -113,6 +113,7 @@
 | [0200-number-of-islands](https://github.com/drag0zz7/leetcode-solutions/tree/main/0200-number-of-islands/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/drag0zz7/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/drag0zz7/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/drag0zz7/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/drag0zz7/leetcode-solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/drag0zz7/leetcode-solutions/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 ## Matrix
@@ -134,6 +135,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/drag0zz7/leetcode-solutions/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/drag0zz7/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -156,4 +158,8 @@
 | ------- | ------- |
 | [0130-surrounded-regions](https://github.com/drag0zz7/leetcode-solutions/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/drag0zz7/leetcode-solutions/tree/main/0200-number-of-islands/) | Medium |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/drag0zz7/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 <!---LeetCode Topics End-->

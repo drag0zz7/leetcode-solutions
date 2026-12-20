@@ -52,6 +52,7 @@
 | [0129-sum-root-to-leaf-numbers](https://github.com/drag0zz7/leetcode-solutions/tree/main/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0222-count-complete-tree-nodes](https://github.com/drag0zz7/leetcode-solutions/tree/main/0222-count-complete-tree-nodes/) | Medium |
 | [0226-invert-binary-tree](https://github.com/drag0zz7/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/drag0zz7/leetcode-solutions/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/drag0zz7/leetcode-solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -63,6 +64,7 @@
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/drag0zz7/leetcode-solutions/tree/main/0117-populating-next-right-pointers-in-each-node-ii/) | Medium |
 | [0129-sum-root-to-leaf-numbers](https://github.com/drag0zz7/leetcode-solutions/tree/main/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0226-invert-binary-tree](https://github.com/drag0zz7/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/drag0zz7/leetcode-solutions/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/drag0zz7/leetcode-solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/drag0zz7/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Breadth-First Search
@@ -75,6 +77,7 @@
 | [0112-path-sum](https://github.com/drag0zz7/leetcode-solutions/tree/main/0112-path-sum/) | Easy |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/drag0zz7/leetcode-solutions/tree/main/0117-populating-next-right-pointers-in-each-node-ii/) | Medium |
 | [0226-invert-binary-tree](https://github.com/drag0zz7/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/drag0zz7/leetcode-solutions/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/drag0zz7/leetcode-solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/drag0zz7/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Binary Tree
@@ -92,6 +95,7 @@
 | [0129-sum-root-to-leaf-numbers](https://github.com/drag0zz7/leetcode-solutions/tree/main/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0222-count-complete-tree-nodes](https://github.com/drag0zz7/leetcode-solutions/tree/main/0222-count-complete-tree-nodes/) | Medium |
 | [0226-invert-binary-tree](https://github.com/drag0zz7/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/drag0zz7/leetcode-solutions/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/drag0zz7/leetcode-solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 ## Array
 | Problem Name | Difficulty |
@@ -131,4 +135,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/drag0zz7/leetcode-solutions/tree/main/0222-count-complete-tree-nodes/) | Medium |
+## Binary Search Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/drag0zz7/leetcode-solutions/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 <!---LeetCode Topics End-->

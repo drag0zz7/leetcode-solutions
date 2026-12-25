@@ -75,6 +75,7 @@
 | [0230-kth-smallest-element-in-a-bst](https://github.com/drag0zz7/leetcode-solutions/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/drag0zz7/leetcode-solutions/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/drag0zz7/leetcode-solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/drag0zz7/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/drag0zz7/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -91,6 +92,7 @@
 | [0226-invert-binary-tree](https://github.com/drag0zz7/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/drag0zz7/leetcode-solutions/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/drag0zz7/leetcode-solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/drag0zz7/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/drag0zz7/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -156,6 +158,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/drag0zz7/leetcode-solutions/tree/main/0222-count-complete-tree-nodes/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/drag0zz7/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -188,6 +191,7 @@
 | ------- | ------- |
 | [0066-plus-one](https://github.com/drag0zz7/leetcode-solutions/tree/main/0066-plus-one/) | Easy |
 | [0319-bulb-switcher](https://github.com/drag0zz7/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/drag0zz7/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |

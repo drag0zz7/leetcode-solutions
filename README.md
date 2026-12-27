@@ -24,6 +24,7 @@
 | [1844-replace-all-digits-with-characters](https://github.com/drag0zz7/leetcode-solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/drag0zz7/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/drag0zz7/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3894-traffic-signal-color](https://github.com/drag0zz7/leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -195,6 +196,7 @@
 | [0066-plus-one](https://github.com/drag0zz7/leetcode-solutions/tree/main/0066-plus-one/) | Easy |
 | [0319-bulb-switcher](https://github.com/drag0zz7/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/drag0zz7/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/drag0zz7/leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -211,4 +213,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3842-toggle-light-bulbs](https://github.com/drag0zz7/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/drag0zz7/leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 <!---LeetCode Topics End-->

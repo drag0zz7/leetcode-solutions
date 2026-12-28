@@ -129,6 +129,7 @@
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/drag0zz7/leetcode-solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/drag0zz7/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/drag0zz7/leetcode-solutions/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/drag0zz7/leetcode-solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -214,4 +215,8 @@
 | ------- | ------- |
 | [3842-toggle-light-bulbs](https://github.com/drag0zz7/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3894-traffic-signal-color](https://github.com/drag0zz7/leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/drag0zz7/leetcode-solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 <!---LeetCode Topics End-->

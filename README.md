@@ -157,6 +157,7 @@
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0069-sqrtx](https://github.com/drag0zz7/leetcode-solutions/tree/main/0069-sqrtx/) | Easy |
 | [0222-count-complete-tree-nodes](https://github.com/drag0zz7/leetcode-solutions/tree/main/0222-count-complete-tree-nodes/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -195,6 +196,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0066-plus-one](https://github.com/drag0zz7/leetcode-solutions/tree/main/0066-plus-one/) | Easy |
+| [0069-sqrtx](https://github.com/drag0zz7/leetcode-solutions/tree/main/0069-sqrtx/) | Easy |
 | [0319-bulb-switcher](https://github.com/drag0zz7/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/drag0zz7/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [3894-traffic-signal-color](https://github.com/drag0zz7/leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
@@ -219,4 +221,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/drag0zz7/leetcode-solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
+## Newton's Method
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0069-sqrtx](https://github.com/drag0zz7/leetcode-solutions/tree/main/0069-sqrtx/) | Easy |
 <!---LeetCode Topics End-->

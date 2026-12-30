@@ -23,6 +23,7 @@
 | ------- | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/drag0zz7/leetcode-solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/drag0zz7/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/drag0zz7/leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/drag0zz7/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3894-traffic-signal-color](https://github.com/drag0zz7/leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Hash Table
@@ -31,6 +32,7 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/drag0zz7/leetcode-solutions/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/drag0zz7/leetcode-solutions/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0146-lru-cache](https://github.com/drag0zz7/leetcode-solutions/tree/main/0146-lru-cache/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/drag0zz7/leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/drag0zz7/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/drag0zz7/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Design
@@ -125,6 +127,7 @@
 | [0200-number-of-islands](https://github.com/drag0zz7/leetcode-solutions/tree/main/0200-number-of-islands/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/drag0zz7/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/drag0zz7/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/drag0zz7/leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/drag0zz7/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/drag0zz7/leetcode-solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/drag0zz7/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
@@ -191,6 +194,7 @@
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/drag0zz7/leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/drag0zz7/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Math
 | Problem Name | Difficulty |

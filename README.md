@@ -212,6 +212,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0210-course-schedule-ii](https://github.com/drag0zz7/leetcode-solutions/tree/main/0210-course-schedule-ii/) | Medium |
+| [1791-find-center-of-star-graph](https://github.com/drag0zz7/leetcode-solutions/tree/main/1791-find-center-of-star-graph/) | Easy |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |

@@ -21,6 +21,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/drag0zz7/leetcode-solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/drag0zz7/leetcode-solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/drag0zz7/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/drag0zz7/leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
@@ -32,6 +33,7 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/drag0zz7/leetcode-solutions/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/drag0zz7/leetcode-solutions/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0146-lru-cache](https://github.com/drag0zz7/leetcode-solutions/tree/main/0146-lru-cache/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/drag0zz7/leetcode-solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/drag0zz7/leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/drag0zz7/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/drag0zz7/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
